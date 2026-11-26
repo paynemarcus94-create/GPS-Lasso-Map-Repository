@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "catalogueVersion": 1,
+  "repositoryName": "GPS Lasso Plus Map Repository",
+  "status": "development",
+  "dataTypes": {
+    "maps": {
+      "name": "Offline Maps",
+      "description": "Offline visual map data"
+    },
+    "routing": {
+      "name": "Road Routing",
+      "description": "Offline road distance and route calculation data"
+    },
+    "localities": {
+      "name": "Plus Code Localities",
+      "description": "Offline community names and short Plus Code reference data"
+    }
+  },
+  "countries": [
+    {
+      "id": "CA",
+      "name": "Canada",
+      "regions": [
+        {
+          "id": "CA-AB",
+          "name": "Alberta",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-BC",
+          "name": "British Columbia",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-MB",
+          "name": "Manitoba",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-NB",
+          "name": "New Brunswick",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-NL",
+          "name": "Newfoundland and Labrador",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-NS",
+          "name": "Nova Scotia",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-NT",
+          "name": "Northwest Territories",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-NU",
+          "name": "Nunavut",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-ON",
+          "name": "Ontario",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-PE",
+          "name": "Prince Edward Island",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-QC",
+          "name": "Quebec",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-SK",
+          "name": "Saskatchewan",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        },
+        {
+          "id": "CA-YT",
+          "name": "Yukon",
+          "packages": {
+            "maps": null,
+            "routing": null,
+            "localities": null
+          }
+        }
+      ]
+    }
+  ],
+  "packages": {},
+  "files": {}
+}
