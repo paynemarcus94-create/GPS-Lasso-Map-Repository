@@ -1,20 +1,34 @@
 {
-  "schemaVersion": 1,
-  "catalogueVersion": 1,
+  "schemaVersion": 2,
+  "catalogueVersion": 2,
   "repositoryName": "GPS Lasso Plus Map Repository",
   "status": "development",
   "dataTypes": {
     "maps": {
       "name": "Offline Maps",
-      "description": "Offline visual map data"
+      "description": "Offline visual map data",
+      "deliveryMode": "regional_download"
     },
     "routing": {
       "name": "Road Routing",
-      "description": "Offline road distance and route calculation data"
+      "description": "Offline road distance and route calculation data",
+      "deliveryMode": "regional_download"
     },
     "localities": {
       "name": "Plus Code Localities",
-      "description": "Offline community names and short Plus Code reference data"
+      "description": "Offline community names and short Plus Code reference data",
+      "deliveryMode": "regional_download"
+    },
+    "satellite": {
+      "name": "Satellite Imagery",
+      "description": "Natural-colour satellite imagery with on-demand streaming and offline caching",
+      "deliveryMode": "on_demand",
+      "plannedSource": "Copernicus Sentinel-2",
+      "plannedNativeResolutionMetres": 10,
+      "plannedArchiveFormat": "PMTiles",
+      "supportsCaching": true,
+      "supportsOfflineAreaStorage": true,
+      "requiresInternetForUncachedImagery": true
     }
   },
   "countries": [
@@ -28,7 +42,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -37,7 +52,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -46,7 +62,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -55,7 +72,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -64,7 +82,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -73,7 +92,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -82,7 +102,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -91,7 +112,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -100,7 +122,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -109,7 +132,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -118,7 +142,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -127,7 +152,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         },
         {
@@ -136,7 +162,8 @@
           "packages": {
             "maps": null,
             "routing": null,
-            "localities": null
+            "localities": null,
+            "satellite": null
           }
         }
       ]
